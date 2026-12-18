@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A community marketplace for Jain essentials, books, pooja items and mindful living.">
+  <title>JinMart — Jain Community Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="announcement">A marketplace built around mindful living <span>✦</span> Supporting our community</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="JinMart home"><span class="brand-mark">ॐ</span><span>Jin<span>Mart</span><small>THE JAIN COMMUNITY STORE</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#shop">Shop</a><a href="#collections">Collections</a><a href="#about">Our values</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="cart-toggle" aria-label="Open shopping cart">🛍 <span class="cart-count" id="cart-count">0</span></button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">MINDFUL CHOICES. MEANINGFUL CONNECTIONS.</p>
+        <h1>Shop with purpose.<br><em>Live with values.</em></h1>
+        <p class="hero-description">Discover thoughtful products inspired by Jain traditions, community and conscious living.</p>
+        <a class="primary-button" href="#shop">Explore the store <span>→</span></a>
+        <div class="hero-note"><span>✦</span> Curated for our community</div>
+      </div>
+      <div class="hero-art" aria-label="Decorative illustration of a mindful shopping collection">
+        <div class="sun"></div><div class="art-card art-card-one"><span>अहिंसा</span><small>COMPASSION</small></div>
+        <div class="art-card art-card-two"><span>☼</span><small>MINDFUL LIVING</small></div>
+        <div class="art-caption">A little more meaning<br>in every choice.</div>
+      </div>
+    </section>
+
+    <section class="benefits" aria-label="Store benefits">
+      <div><span>✧</span><p><b>Community first</b><small>Made for our people</small></p></div>
+      <div><span>♧</span><p><b>Conscious choices</b><small>Thoughtful everyday finds</small></p></div>
+      <div><span>♡</span><p><b>Tradition meets today</b><small>Rooted in our values</small></p></div>
+    </section>
+
+    <section class="section collection-section" id="collections">
+      <div class="section-heading"><div><p class="eyebrow">BROWSE BY INTEREST</p><h2>Find your kind of <em>meaning.</em></h2></div><p>Explore collections selected for<br>different parts of your journey.</p></div>
+      <div class="category-grid">
+        <button class="category-card" data-category="Books"><span class="category-icon">▤</span><b>Books & learning</b><small>Wisdom to take along</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Pooja"><span class="category-icon">✺</span><b>Pooja essentials</b><small>For your sacred space</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Lifestyle"><span class="category-icon">♧</span><b>Mindful lifestyle</b><small>Everyday, more consciously</small><span class="category-arrow">↗</span></button>
+        <button class="category-card" data-category="Gifts"><span class="category-icon">◇</span><b>Gifts & keepsakes</b><small>Share something meaningful</small><span class="category-arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="shop">
+      <div class="section-heading shop-heading"><div><p class="eyebrow">THE COMMUNITY EDIT</p><h2>Picked with <em>purpose.</em></h2></div><span class="product-total" id="product-total">8 products</span></div>
+      <div class="shop-toolbar">
+        <div class="filter-pills" id="filter-pills">
+          <button class="filter-pill active" data-category="All">All products</button>
+          <button class="filter-pill" data-category="Books">Books</button>
+          <button class="filter-pill" data-category="Pooja">Pooja</button>
+          <button class="filter-pill" data-category="Lifestyle">Lifestyle</button>
+          <button class="filter-pill" data-category="Gifts">Gifts</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Search products..." aria-label="Search products"></label>
+      </div>
+      <div class="product-grid" id="product-grid"></div>
+    </section>
+
+    <section class="values-banner" id="about"><div class="values-symbol">अहिंसा</div><div><p class="eyebrow">MORE THAN A MARKETPLACE</p><h2>Commerce with a <em>conscience.</em></h2><p>We believe the things we bring into our lives can reflect what we stand for: compassion, simplicity, learning and community.</p></div><a href="#shop" class="text-link">Discover the collection ↗</a></section>
+  </main>
+
+  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">ॐ</span><span>Jin<span>Mart</span><small>THE JAIN COMMUNITY STORE</small></span></a><p>Rooted in values. Made for community.</p><small>© 2026 JinMart. Demo storefront — no real orders are placed.</small></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR SELECTION</p><h2>Your cart <span id="drawer-count">(0)</span></h2></div><button class="close-button" id="cart-close" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer"><div class="subtotal"><span>Subtotal</span><b id="cart-subtotal">₹0</b></div><p>Shipping and taxes calculated at checkout.</p><button class="primary-button checkout-button" id="checkout-button">Continue to checkout <span>→</span></button><small class="demo-note">Demo only — checkout is not connected to a payment gateway.</small></div>
+  </aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
